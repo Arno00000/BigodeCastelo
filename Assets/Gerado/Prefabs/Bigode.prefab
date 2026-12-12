@@ -133,6 +133,8 @@ MonoBehaviour:
   quedaMaxima: 18
   tempoCoyote: 0.1
   tempoBufferPulo: 0.12
+  pulosExtras: 1
+  forcaPuloDuplo: 0.9
   velocidadeEscalada: 4
   velocidadeLateralEscalada: 2.5
 --- !u!114 &1715030789604071192
