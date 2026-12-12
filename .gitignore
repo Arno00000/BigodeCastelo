@@ -1,0 +1,48 @@
+# Unity — pastas geradas automaticamente
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Arquivos de IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Executáveis e pacotes (a entrega do .zip vai separada)
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# Python (Ferramentas)
+__pycache__/
+*.pyc
